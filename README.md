@@ -13,7 +13,7 @@
 
 ## Status
 
-🟢 **Checkpoint 2 concluído.** Aguardando a apresentação final à banca (08/12/2026). Os slides estão em [`apresentacao/`](apresentacao/). O app está no ar em **https://app.healthprumo.online**, com a API em `https://api.healthprumo.online`. O app Android pode ser baixado em **https://download.healthprumo.online**. Código em [prumo-web](https://github.com/Health-Prumo/prumo-web), [prumo-mobile](https://github.com/Health-Prumo/prumo-mobile) e [prumo-api](https://github.com/Health-Prumo/prumo-api). Este repositório reúne a proposta, os docs e a identidade visual.
+🟢 **Checkpoint 2 concluído.** Aguardando a apresentação final à banca (08/12/2026). Os slides e o vídeo de demonstração estão em [`apresentacao/`](apresentacao/). O app está no ar em **https://app.healthprumo.online**, com a API em `https://api.healthprumo.online`. O app Android pode ser baixado em **https://download.healthprumo.online**. Código em [prumo-web](https://github.com/Health-Prumo/prumo-web), [prumo-mobile](https://github.com/Health-Prumo/prumo-mobile) e [prumo-api](https://github.com/Health-Prumo/prumo-api). Este repositório reúne a proposta, os docs e a identidade visual.
 
 ## Pitch
 
@@ -22,6 +22,8 @@ Quase um terço dos adultos do mundo não se movimenta o suficiente, e boa parte
 → [Pitch completo](docs/05-pitch.md) · Slides da apresentação final: [PDF](apresentacao/prumo-pitch.pdf) e [PowerPoint](apresentacao/prumo-pitch.pptx)
 
 ## O app funcionando
+
+🎬 **[Vídeo de demonstração](apresentacao/prumo-demo.mp4)** (1min28s): o app Android no celular, da abertura ao Coach, passando por Hoje, Histórico, registro do dia e Perfil.
 
 Prints do app no ar, no celular (web e Android) e no computador. Os dados são de uma usuária fictícia, com 14 dias de registros de exemplo. As respostas do Coach vêm do modo de teste da API.
 
@@ -133,7 +135,7 @@ Os mockups são feitos em HTML e CSS, em [`assets/mockups/src/`](assets/mockups/
 ├── README.md
 ├── AGENTS.md           # contexto do projeto para agentes de IA (Claude Code, Codex)
 ├── CLAUDE.md           # importa o AGENTS.md
-├── apresentacao/       # slides da apresentação final (PPTX e PDF, com roteiro nas notas)
+├── apresentacao/       # slides da apresentação final (PPTX e PDF) e vídeo de demonstração
 ├── assets/
 │   ├── brand/          # logo, símbolo e ícone do app (SVG)
 │   │   ├── png/        # exportações em PNG, paleta e o ícone original
