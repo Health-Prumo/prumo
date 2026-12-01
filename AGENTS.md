@@ -34,8 +34,8 @@ Professor mentor e licença: **a definir**.
 | Período | Etapa | Status |
 |---|---|---|
 | 19/10 a 30/10/2026 | Checkpoint 1: Ideação (problema, bases, solução, identidade, pitch) | Concluído |
-| 09/11 a 27/11/2026 | Checkpoint 2: protótipo funcional, README com prints e vídeo | Em andamento: app no ar em 24/11 |
-| 07 e 08/12/2026 | Apresentação final à banca | — |
+| 09/11 a 27/11/2026 | Checkpoint 2: protótipo funcional, README com prints e vídeo | Concluído: app no ar em 24/11, slides no repositório em 01/12 |
+| 07 e 08/12/2026 | Apresentação final à banca (grupo apresenta em 08/12, a partir das 19h, se estiver entre os 20 selecionados em 03/12) | Aguardando |
 
 ## 3. Repositórios (organização GitHub `Health-Prumo`)
 
@@ -186,7 +186,8 @@ Guia completo em [`docs/04-identidade-visual.md`](docs/04-identidade-visual.md).
 
 - Definir o público final (adultos sedentários ou universitários).
 - Definir professor mentor e licença.
-- Checkpoint 2: calibrar os pesos da nota de energia (hoje iguais e provisórios, em `PRUMO_PESOS`) e trocar os indicadores do Vigitel e da PNS marcados como pendentes no `referencias.json` do `prumo-api` pelos números reais (ver "Pendências" em `docs/02-bases-de-dados.md`). Prints no README feitos em 26/11 (usuária fictícia, API local com dados de exemplo); falta o vídeo.
+- Depois do Checkpoint 2: calibrar os pesos da nota de energia (hoje iguais e provisórios, em `PRUMO_PESOS`) e trocar os indicadores do Vigitel e da PNS marcados como pendentes no `referencias.json` do `prumo-api` pelos números reais (ver "Pendências" em `docs/02-bases-de-dados.md`). Prints no README feitos em 26/11 (usuária fictícia, API local com dados de exemplo).
+- **Vídeo de demonstração:** requisito do Checkpoint 2 ainda não entregue. Tem que estar no repositório até 04/12, junto com os slides (já entregues em `apresentacao/`).
 - Qualidade e segurança: já rodam no GitHub Actions o `ruff`, `mypy`, `bandit` e `pytest` no `prumo-api`; TypeScript `strict`, ESLint, Prettier e Vitest no `prumo-web`; `gitleaks` e Dependabot no `prumo-api`, no `prumo-web` e no `prumo-mobile` (que também compila o APK no CI). Faltam o `gitleaks` no pre-commit, o CodeQL e os repositórios de Terraform.
 - Bedrock: a conta estava em verificação pela AWS em 24/11 e o Nova Micro respondia `AccessDeniedException`; a API cai no modo mock até liberar. Conferir de novo e testar o card real.
 - EventBridge Scheduler (resumo diário): a API já aceita o evento, mas o agendamento ainda não foi criado no Terraform.

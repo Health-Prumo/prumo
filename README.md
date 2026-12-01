@@ -13,7 +13,7 @@
 
 ## Status
 
-🟡 **Checkpoint 2: protótipo funcional** (09/11 a 27/11/2026). O app está no ar em **https://app.healthprumo.online**, com a API em `https://api.healthprumo.online`. O app Android pode ser baixado em **https://download.healthprumo.online**. Código em [prumo-web](https://github.com/Health-Prumo/prumo-web), [prumo-mobile](https://github.com/Health-Prumo/prumo-mobile) e [prumo-api](https://github.com/Health-Prumo/prumo-api). Este repositório reúne a proposta, os docs e a identidade visual.
+🟢 **Checkpoint 2 concluído.** Aguardando a apresentação final à banca (08/12/2026). Os slides estão em [`apresentacao/`](apresentacao/). O app está no ar em **https://app.healthprumo.online**, com a API em `https://api.healthprumo.online`. O app Android pode ser baixado em **https://download.healthprumo.online**. Código em [prumo-web](https://github.com/Health-Prumo/prumo-web), [prumo-mobile](https://github.com/Health-Prumo/prumo-mobile) e [prumo-api](https://github.com/Health-Prumo/prumo-api). Este repositório reúne a proposta, os docs e a identidade visual.
 
 ## Pitch
 
@@ -157,8 +157,8 @@ Os mockups são feitos em HTML e CSS, em [`assets/mockups/src/`](assets/mockups/
 | Período       | Etapa                                                        | Status          |
 | ------------- | ------------------------------------------------------------ | --------------- |
 | 19/10 a 30/10 | Checkpoint 1: Ideação                                        | 🟢 concluído    |
-| 09/11 a 27/11 | Checkpoint 2: Protótipo funcional, README com prints e vídeo | 🟡 em andamento |
-| 07 e 08/12    | Apresentação final à banca                                   | ⚪              |
+| 09/11 a 27/11 | Checkpoint 2: Protótipo funcional, README com prints e vídeo | 🟢 concluído    |
+| 07 e 08/12    | Apresentação final à banca                                   | 🟡 aguardando   |
 
 ## Equipe
 
