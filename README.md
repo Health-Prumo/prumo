@@ -7,6 +7,11 @@
   Projeto do <a href="https://fmu-tech-inovacao-20262.vercel.app/">FMU Tech Inovação 2026.2</a> · ODS 3: Saúde e Bem-Estar
 </p>
 
+<p align="center">
+  <a href="apresentacao/prumo-demo.mp4"><img src="apresentacao/prumo-demo-capa.jpg" alt="Vídeo de demonstração do Prumo: tela Hoje com a nota de energia 7,9 e as sugestões do dia" width="280"></a><br>
+  <sub>▶ <a href="apresentacao/prumo-demo.mp4">Veja o Prumo funcionando</a> (1min26s, app Android)</sub>
+</p>
+
 ---
 
 > ⚠️ **O Prumo não substitui orientação médica.** É uma ferramenta de autopercepção e incentivo a hábitos saudáveis.
@@ -23,7 +28,7 @@ Quase um terço dos adultos do mundo não se movimenta o suficiente, e boa parte
 
 ## O app funcionando
 
-🎬 **[Vídeo de demonstração](apresentacao/prumo-demo.mp4)** (1min28s): o app Android no celular, da abertura ao Coach, passando por Hoje, Histórico, registro do dia e Perfil.
+🎬 **[Vídeo de demonstração](apresentacao/prumo-demo.mp4)** (1min26s): o app Android no celular, da abertura animada ao Perfil, passando por Hoje, Histórico, registro do dia e Coach.
 
 Prints do app no ar, no celular (web e Android) e no computador. Os dados são de uma usuária fictícia, com 14 dias de registros de exemplo. As respostas do Coach vêm do modo de teste da API.
 
