@@ -19,7 +19,7 @@
 
 Quase um terço dos adultos do mundo não se movimenta o suficiente, e boa parte das pessoas dorme pouco, passa horas na tela e come mal sem perceber o quanto isso pesa na energia do dia a dia. O **Prumo** responde a uma pergunta simples, "como estou hoje?": em menos de um minuto o usuário registra sono, atividade, água, alimentação, humor e tempo de tela, e recebe um retrato do seu dia com uma ou duas sugestões práticas. As notas são calculadas por regras transparentes, comparando o usuário com o próprio padrão e com **dados públicos reais** (OMS, Guia Alimentar, Vigitel e PNS), e um modelo de linguagem apenas traduz esses números em conselhos claros, sem inventar dados.
 
-→ [Pitch completo](docs/05-pitch.md)
+→ [Pitch completo](docs/05-pitch.md) · Slides da apresentação final: [PDF](apresentacao/prumo-pitch.pdf) e [PowerPoint](apresentacao/prumo-pitch.pptx)
 
 ## O app funcionando
 
@@ -133,6 +133,7 @@ Os mockups são feitos em HTML e CSS, em [`assets/mockups/src/`](assets/mockups/
 ├── README.md
 ├── AGENTS.md           # contexto do projeto para agentes de IA (Claude Code, Codex)
 ├── CLAUDE.md           # importa o AGENTS.md
+├── apresentacao/       # slides da apresentação final (PPTX e PDF, com roteiro nas notas)
 ├── assets/
 │   ├── brand/          # logo, símbolo e ícone do app (SVG)
 │   │   ├── png/        # exportações em PNG, paleta e o ícone original

@@ -58,6 +58,7 @@ Todos são **públicos**. Nunca coloque segredo, chave, senha ou e-mail pessoal 
 README.md                       # vitrine do projeto (pitch, problema, solução, identidade, cronograma)
 AGENTS.md                       # este arquivo
 CLAUDE.md                       # importa o AGENTS.md (Claude Code)
+apresentacao/                   # prumo-pitch.pptx e .pdf: slides da apresentação final (roteiro de 5 min nas notas). Entrega obrigatória até 04/12
 docs/
   01-problema.md                # problema, ODS 3, público-alvo, recorte
   02-bases-de-dados.md          # Vigitel, PNS 2019, OMS 2020, Guia Alimentar; pendências do CP2
