@@ -2,6 +2,8 @@
 
 Levantamento dos serviços da AWS para a primeira versão do Prumo, com custo estimado para a fase de validação (hackathon e apresentação à banca). O objetivo é rodar o projeto inteiro **dentro dos créditos de conta nova da AWS**, sem nenhuma cobrança no cartão.
 
+> **Encerrado em 07/12/2026.** Ao fim do projeto, todas as unidades do `tf-environments` foram destruídas com `terragrunt destroy` e a conta da AWS foi fechada. Este documento fica como registro da arquitetura e dos custos. O código em `tf-blueprint` e `tf-environments` permite recriar tudo numa conta nova.
+
 - **Região:** `us-east-1` (Norte da Virgínia)
 - **Preços:** oficiais, da [AWS Price List API](https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/index.json), publicação de 30/10/2026
 

@@ -18,7 +18,7 @@
 
 ## Status
 
-🟢 **Checkpoint 2 concluído.** Aguardando a apresentação final à banca (08/12/2026). Os slides e o vídeo de demonstração estão em [`apresentacao/`](apresentacao/). O app está no ar em **https://app.healthprumo.online**, com a API em `https://api.healthprumo.online`. O app Android pode ser baixado em **https://download.healthprumo.online**. Código em [prumo-web](https://github.com/Health-Prumo/prumo-web), [prumo-mobile](https://github.com/Health-Prumo/prumo-mobile) e [prumo-api](https://github.com/Health-Prumo/prumo-api). Este repositório reúne a proposta, os docs e a identidade visual.
+🏁 **Projeto encerrado.** A apresentação final à banca foi em 04/12/2026. Os slides e o vídeo de demonstração estão em [`apresentacao/`](apresentacao/). O app, a API e o download do app Android ficaram no ar até 07/12/2026, quando a infraestrutura na AWS foi desmontada e a conta fechada. Para ver o Prumo funcionando, assista ao vídeo abaixo. Código em [prumo-web](https://github.com/Health-Prumo/prumo-web), [prumo-mobile](https://github.com/Health-Prumo/prumo-mobile) e [prumo-api](https://github.com/Health-Prumo/prumo-api). Este repositório reúne a proposta, os docs e a identidade visual.
 
 ## Pitch
 
@@ -43,7 +43,7 @@ Prints do app no ar, no celular (web e Android) e no computador. Os dados são d
     <td align="center"><img src="assets/prints/celular-historico.png" alt="Histórico com gráficos de energia e sono" width="100%"><br><b>Histórico</b><br><sub>Evolução em 7 e 30 dias</sub></td>
     <td align="center"><img src="assets/prints/celular-coach.png" alt="Conversa com o Coach Prumo sobre sono e energia" width="100%"><br><b>Coach IA</b><br><sub>Conhece os últimos 30 dias</sub></td>
     <td align="center"><img src="assets/prints/celular-perfil.png" alt="Perfil com exportação e exclusão dos dados" width="100%"><br><b>Perfil e privacidade</b><br><sub>Exportar e apagar (LGPD)</sub></td>
-    <td align="center" valign="middle"><b>Experimente</b><br><br><a href="https://app.healthprumo.online">app.healthprumo.online</a><br><sub>no navegador</sub><br><br><a href="https://download.healthprumo.online">download.healthprumo.online</a><br><sub>app Android</sub></td>
+    <td align="center" valign="middle"><b>Fora do ar</b><br><br><sub>O app ficou no ar até 07/12/2026.</sub><br><br><a href="apresentacao/prumo-demo.mp4">Veja o vídeo</a></td>
   </tr>
 </table>
 
@@ -103,6 +103,8 @@ A decisão central é **separar o cálculo da explicação**: o código calcula 
 <img src="assets/arquitetura/arquitetura-aws.png" alt="Arquitetura do Prumo na AWS" width="100%">
 
 Arquitetura serverless em `us-east-1`, com a Lambda em subnets privadas de duas zonas de disponibilidade e acesso aos serviços da AWS por VPC endpoints, sem NAT Gateway. No cenário de teste (3 pessoas por 1 mês), o custo estimado é de **US$ 29,36 no mês**, coberto pelos créditos de conta nova.
+
+A infraestrutura foi desmontada em 07/12/2026, ao fim do projeto. O código em [tf-blueprint](https://github.com/Health-Prumo/tf-blueprint) e [tf-environments](https://github.com/Health-Prumo/tf-environments) permite recriá-la numa conta nova.
 
 → [Serviços, decisões, custos e estimativa no formato da AWS Pricing Calculator](docs/06-infraestrutura-aws.md)
 
@@ -165,7 +167,7 @@ Os mockups são feitos em HTML e CSS, em [`assets/mockups/src/`](assets/mockups/
 | ------------- | ------------------------------------------------------------ | --------------- |
 | 19/10 a 30/10 | Checkpoint 1: Ideação                                        | 🟢 concluído    |
 | 09/11 a 27/11 | Checkpoint 2: Protótipo funcional, README com prints e vídeo | 🟢 concluído    |
-| 07 e 08/12    | Apresentação final à banca                                   | 🟡 aguardando   |
+| 04/12         | Apresentação final à banca                                   | 🟢 concluído    |
 
 ## Equipe
 

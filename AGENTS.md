@@ -35,7 +35,8 @@ Professor mentor e licença: **a definir**.
 |---|---|---|
 | 19/10 a 30/10/2026 | Checkpoint 1: Ideação (problema, bases, solução, identidade, pitch) | Concluído |
 | 09/11 a 27/11/2026 | Checkpoint 2: protótipo funcional, README com prints e vídeo | Concluído: app no ar em 24/11, slides e vídeo no repositório em 01/12 |
-| 07 e 08/12/2026 | Apresentação final à banca (grupo apresenta em 08/12, a partir das 19h, se estiver entre os 20 selecionados em 03/12) | Aguardando |
+| 04/12/2026 | Apresentação final à banca (a data mudou de 08/12 para 04/12) | Concluído |
+| 07/12/2026 | Encerramento: infraestrutura AWS desmontada (`terragrunt destroy` em todas as unidades) e conta fechada | Concluído |
 
 ## 3. Repositórios (organização GitHub `Health-Prumo`)
 
@@ -47,10 +48,10 @@ Todos são **públicos**. Nunca coloque segredo, chave, senha ou e-mail pessoal 
 | [`.github`](https://github.com/Health-Prumo/.github) | `profile/README.md` = página de apresentação da organização |
 | [`tf-blueprint`](https://github.com/Health-Prumo/tf-blueprint) | Módulos Terraform reutilizáveis, versionados por tag (hoje `v0.5.0`: `budgets`, `cost-anomaly`, `dns-zone`, `static-site`, `network`, `dynamodb-table`, `cognito-auth` e `serverless-api`) |
 | [`tf-environments`](https://github.com/Health-Prumo/tf-environments) | Ambientes em Terragrunt que consomem o `tf-blueprint` (hoje `global/budgets`, `global/cost-anomaly`, `global/dns` e `global/landing`, e o app em `dev/network`, `dev/data`, `dev/auth`, `dev/api`, `dev/web` e `dev/mobile`) |
-| [`prumo-web`](https://github.com/Health-Prumo/prumo-web) | Front-end (React + TypeScript, Vite), no ar em `https://app.healthprumo.online`. Publicação por `scripts/deploy.sh` |
-| [`prumo-api`](https://github.com/Health-Prumo/prumo-api) | API (Python, Lambda, DynamoDB, Bedrock), no ar em `https://api.healthprumo.online`. Publicação por `scripts/deploy.sh` |
-| [`prumo-mobile`](https://github.com/Health-Prumo/prumo-mobile) | App Android (Capacitor) que empacota o `prumo-web` por tag (`prumo-web.ref`). APK para baixar em `https://download.healthprumo.online`. Publicação por `scripts/build.sh release` e `scripts/deploy.sh` |
-| [`Prumo-landing`](https://github.com/Health-Prumo/Prumo-landing) | Landing page estática (um `index.html`), publicada em `https://healthprumo.online` |
+| [`prumo-web`](https://github.com/Health-Prumo/prumo-web) | Front-end (React + TypeScript, Vite). Ficou no ar em `https://app.healthprumo.online` até 07/12/2026. Publicação por `scripts/deploy.sh` |
+| [`prumo-api`](https://github.com/Health-Prumo/prumo-api) | API (Python, Lambda, DynamoDB, Bedrock). Ficou no ar em `https://api.healthprumo.online` até 07/12/2026. Publicação por `scripts/deploy.sh` |
+| [`prumo-mobile`](https://github.com/Health-Prumo/prumo-mobile) | App Android (Capacitor) que empacota o `prumo-web` por tag (`prumo-web.ref`). O APK era baixado em `https://download.healthprumo.online` (fora do ar desde 07/12/2026). Publicação por `scripts/build.sh release` e `scripts/deploy.sh` |
+| [`Prumo-landing`](https://github.com/Health-Prumo/Prumo-landing) | Landing page estática (um `index.html`). Ficou publicada em `https://healthprumo.online` até 07/12/2026 |
 
 ### Estrutura deste repositório
 
@@ -89,6 +90,8 @@ assets/
 **Por que Nova Micro e não Claude no Bedrock:** os modelos da Anthropic no Bedrock são cobrados pelo AWS Marketplace, que os créditos do plano Free não cobrem. O ID do modelo fica numa variável de ambiente da Lambda.
 
 ## 5. AWS
+
+> **Encerrado em 07/12/2026.** Todas as unidades do `tf-environments` foram destruídas com `terragrunt destroy` e a conta `444331926746` foi fechada pela root (fechamento definitivo após 90 dias, por volta de 07/03/2027). O domínio `healthprumo.online` será excluído na GoDaddy. O conteúdo abaixo é o registro de como a infraestrutura era; para recriá-la, use uma conta nova e ajuste o ID nos `root.hcl`.
 
 ### Conta
 
@@ -183,6 +186,8 @@ Guia completo em [`docs/04-identidade-visual.md`](docs/04-identidade-visual.md).
 - **Serviço novo da AWS:** sobe pelo Terraform já com as tags padrão do `root.hcl` (`ze = porvux` e as demais), e no mesmo trabalho entram no desenho (`assets/arquitetura/`, regenerado fora do repositório) e no `docs/06-infraestrutura-aws.md` (fluxo, tabela de serviços e custo).
 
 ## 9. Pendências conhecidas
+
+> Com o projeto encerrado em 07/12/2026, as pendências que dependem da AWS (Bedrock, EventBridge, teste no celular, créditos) ficaram sem efeito. A lista fica como registro do que faltava.
 
 - Definir o público final (adultos sedentários ou universitários).
 - Definir professor mentor e licença.
